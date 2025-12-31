@@ -28,6 +28,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
       in: window,
       launchOptions: launchOptions
     )
+    
+    Customizations.apply()
+    CameraCustomization.apply()
 
     return true
   }
